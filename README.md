@@ -20,14 +20,12 @@ When I’m not studying or programming, I usually watch movies, mainly from the 
 <!--START_SECTION:waka-->
 
 ```java
-From: 05 November 2026 - To: 05 December 2026
+From: 06 November 2026 - To: 06 December 2026
 
-Total Time: 14 hrs 38 mins
+Total Time: 20 hrs 19 mins
 
-JavaScript        3 hrs 52 mins         ▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   26.49 %
-HTML              1 hr 58 mins          ▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   13.50 %
-CSS               1 hr 31 mins          ▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   10.39 %
-PowerShell        1 hr 19 mins          ▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   09.00 %
+JavaScript        5 hrs 43 mins         ▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   28.20 %
+Other             2 hrs 8 mins          ▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   10.52 %
 ```
 
 <!--END_SECTION:waka-->
