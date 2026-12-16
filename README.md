@@ -20,7 +20,7 @@ When I’m not studying or programming, I usually watch movies, mainly from the 
 <!--START_SECTION:waka-->
 
 ```java
-From: 13 November 2026 - To: 13 December 2026
+From: 14 November 2026 - To: 14 December 2026
 
 Total Time: 22 hrs 24 mins
 
