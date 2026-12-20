@@ -5,11 +5,6 @@ I’m a self-taught software developer from Poland 🇵🇱. I’ve been coding 
 
 When I’m not studying or programming, I usually watch movies, mainly from the last century.
 
-### Experience
-`2024 – Present`
-- Founder & Lead Developer ▸ [Moonage-Studios](https://github.com/Moonage-Studios)
-- Founder ▸ [MoonageMC](https://github.com/MoonageMC)
-
 ### Stack
 - **Web** · JavaScript · Tailwind CSS · HTML<br>
 - **Backend** · Java · PaperAPI · Maven · Gradle · Python · PHP · Laravel*<br>
