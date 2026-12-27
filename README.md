@@ -15,7 +15,7 @@ When I’m not studying or programming, I usually watch movies, mainly from the 
 <!--START_SECTION:waka-->
 
 ```java
-From: 24 November 2026 - To: 24 December 2026
+From: 25 November 2026 - To: 25 December 2026
 
 Total Time: 20 hrs 51 mins
 
